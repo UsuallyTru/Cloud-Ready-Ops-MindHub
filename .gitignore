@@ -1,0 +1,11 @@
+# AWS private keys
+*.pem
+*.ppk
+
+# Environment variables
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
