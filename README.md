@@ -25,7 +25,7 @@ The project uses an AWS cloud architecture with a public subnet for the web serv
 
 ## Architecture Diagram
 
-![Cloud-Ready Ops Architecture](diagrams/ArquitecturaCloudReady.png)
+![Cloud-Ready Ops Architecture](diagrams/ArquitecturaCloudReady.drawio.png)
 
 ## Project Status
 
