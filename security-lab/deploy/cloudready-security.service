@@ -1,0 +1,20 @@
+[Unit]
+Description=Cloud-Ready Security Lab DEMO
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/proyecto
+EnvironmentFile=/home/ubuntu/proyecto/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/home/ubuntu/proyecto/.venv/bin/gunicorn --workers 2 --worker-class gthread --threads 4 --timeout 120 --bind 127.0.0.1:8000 --access-logfile - --error-logfile - run:app
+Restart=on-failure
+RestartSec=3
+PrivateTmp=true
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

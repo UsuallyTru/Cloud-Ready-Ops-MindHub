@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+coverage.xml
+.coverage
+htmlcov/
+
+# Runtime logs
+logs/*.log
+!logs/.gitkeep
+
+# Runtime / temporary
+*.pid
+*.sock
+
+# Deployment backups generated on server
+deploy/backups/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

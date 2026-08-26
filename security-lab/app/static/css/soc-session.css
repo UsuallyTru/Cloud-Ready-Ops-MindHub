@@ -1,0 +1,15 @@
+.reset-button {
+  color: var(--cyan);
+  border-left: 1px solid var(--line);
+  padding-left: 14px;
+}
+
+.live-control > strong {
+  color: var(--green);
+  font: 10px var(--mono);
+  letter-spacing: .12em;
+}
+
+.history-mode .live-control > strong {
+  color: var(--amber);
+}

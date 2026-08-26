@@ -1,10 +1,19 @@
 # AWS private keys
 *.pem
+*.key
 *.ppk
 
 # Environment variables
 .env
 .env.*
+!security-lab/.env.example
+
+# Cloud-Ready Security Lab
+security-lab/.env
+security-lab/.venv/
+security-lab/venv/
+security-lab/logs/*.log
+security-lab/deploy/backups/
 
 # Operating system files
 .DS_Store

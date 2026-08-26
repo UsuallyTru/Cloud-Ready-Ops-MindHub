@@ -1,0 +1,17 @@
+# Review and adapt; this file is not installed automatically.
+[Unit]
+Description=Cloud-Ready Security Lab
+After=network.target
+
+[Service]
+User=cloudready
+Group=cloudready
+WorkingDirectory=/path/to/cloud-ready-ops
+EnvironmentFile=/path/to/cloud-ready-ops/.env
+ExecStart=/path/to/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:8000 run:app
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
+

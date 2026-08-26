@@ -625,3 +625,14 @@ Before the final defense, the project must include:
 * **Final Documentation:** In progress
 * **Technical English Oral Defense:** In preparation
 
+---
+
+# Cloud-Ready Security Lab
+
+As an extension of the infrastructure project, this repository now includes a controlled Blue Team/SOC demonstration built with Flask and Gunicorn behind Nginx, using the private MySQL database.
+
+The lab provides an Attack Simulation Console and a SOC Analyst Console for three controlled scenarios: Brute Force, Unauthorized Access, and File Integrity. Its Cloud-Ready Detection Engine applies deterministic detection rules, persists security telemetry, streams real-time alerts through Server-Sent Events (SSE), and links evidence to analyst playbooks.
+
+The attacks are simulated safely, while persistence, detection, and monitoring are real application behavior. The current implementation does not use an external SIEM and does not claim external Wazuh detection.
+
+[View the Cloud-Ready Security Lab documentation](security-lab/README.md)

@@ -1,0 +1,5 @@
+Cloud-Ready Security Lab controlled FIM canary.
+Only the file-integrity simulation may append to this file.
+
+controlled-change=2026-08-25T19:01:08.376936+00:00
+controlled-change=2026-08-25T19:48:28.368214+00:00

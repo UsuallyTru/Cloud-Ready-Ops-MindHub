@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>{% block title %}Cloud-Ready Security Lab{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  {% block styles %}{% endblock %}
+</head>
+<body data-page="{% block page %}base{% endblock %}">
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">CR</span><span>Cloud-Ready</span><small>SECURITY LAB</small></a><nav><a href="/">Overview</a><a href="/attack">Attack Console</a><a href="/soc">SOC Console</a></nav><span class="lab-pill"><i class="status-dot active"></i> CONTROLLED LAB</span></header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer><span>Cloud-Ready Security Lab</span><span>Deterministic educational telemetry · No real attacks · No external SIEM connected</span></footer>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>
